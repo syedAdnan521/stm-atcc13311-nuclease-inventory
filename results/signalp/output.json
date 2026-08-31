@@ -1,0 +1,808 @@
+{
+  "INFO": {
+    "failedjobs": 0,
+    "size": 33
+  },
+  "CSV_FILE": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/prediction_results.txt",
+  "MATURE_FILE": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/processed_entries.fasta",
+  "GFF_FILE": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output.gff3",
+  "ZIP_FILE": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_all_results.zip",
+  "SEQUENCES": {
+    "IZ85_RS00810": {
+      "Name": "IZ85_RS00810",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS00810_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS00810_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS00810_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS00950": {
+      "Name": "IZ85_RS00950",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS00950_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS00950_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS00950_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS01305": {
+      "Name": "IZ85_RS01305",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS01305_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS01305_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS01305_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS01685": {
+      "Name": "IZ85_RS01685",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS01685_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS01685_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS01685_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS01955": {
+      "Name": "IZ85_RS01955",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS01955_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS01955_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS01955_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS02290": {
+      "Name": "IZ85_RS02290",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS02290_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS02290_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS02290_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS02965": {
+      "Name": "IZ85_RS02965",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS02965_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS02965_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS02965_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.0003,
+        0.9989,
+        0.0002,
+        0.0003,
+        0.0002,
+        0.0002
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": "Cleavage site between pos. 23 and 24. Probability 0.972816"
+    },
+    "IZ85_RS03970": {
+      "Name": "IZ85_RS03970",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS03970_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS03970_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS03970_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS04415": {
+      "Name": "IZ85_RS04415",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS04415_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS04415_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS04415_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS05695": {
+      "Name": "IZ85_RS05695",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS05695_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS05695_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS05695_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS06300": {
+      "Name": "IZ85_RS06300",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS06300_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS06300_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS06300_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS06460": {
+      "Name": "IZ85_RS06460",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS06460_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS06460_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS06460_plot.txt",
+      "Prediction": "Lipoprotein signal peptide (Sec/SPII)",
+      "Likelihood": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": "Cleavage site between pos. 18 and 19. Probability 0.997042"
+    },
+    "IZ85_RS08125": {
+      "Name": "IZ85_RS08125",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS08125_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS08125_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS08125_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS08420": {
+      "Name": "IZ85_RS08420",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS08420_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS08420_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS08420_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS09975": {
+      "Name": "IZ85_RS09975",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS09975_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS09975_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS09975_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS11525": {
+      "Name": "IZ85_RS11525",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS11525_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS11525_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS11525_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS12105": {
+      "Name": "IZ85_RS12105",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS12105_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS12105_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS12105_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS14940": {
+      "Name": "IZ85_RS14940",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS14940_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS14940_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS14940_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS15455": {
+      "Name": "IZ85_RS15455",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS15455_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS15455_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS15455_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.0002,
+        0.9993,
+        0.0001,
+        0.0002,
+        0.0001,
+        0.0001
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": "Cleavage site between pos. 22 and 23. Probability 0.980004"
+    },
+    "IZ85_RS15870": {
+      "Name": "IZ85_RS15870",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS15870_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS15870_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS15870_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS15905": {
+      "Name": "IZ85_RS15905",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS15905_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS15905_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS15905_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS16350": {
+      "Name": "IZ85_RS16350",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS16350_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS16350_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS16350_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS16665": {
+      "Name": "IZ85_RS16665",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS16665_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS16665_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS16665_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS17025": {
+      "Name": "IZ85_RS17025",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS17025_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS17025_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS17025_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS17550": {
+      "Name": "IZ85_RS17550",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS17550_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS17550_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS17550_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS18845": {
+      "Name": "IZ85_RS18845",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS18845_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS18845_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS18845_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS19200": {
+      "Name": "IZ85_RS19200",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS19200_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS19200_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS19200_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS22060": {
+      "Name": "IZ85_RS22060",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS22060_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS22060_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS22060_plot.txt",
+      "Prediction": "Signal Peptide (Sec/SPI)",
+      "Likelihood": [
+        0.0004,
+        0.9987,
+        0.0003,
+        0.0002,
+        0.0002,
+        0.0002
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": "Cleavage site between pos. 19 and 20. Probability 0.975727"
+    },
+    "IZ85_RS22490": {
+      "Name": "IZ85_RS22490",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS22490_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS22490_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS22490_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS22560": {
+      "Name": "IZ85_RS22560",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS22560_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS22560_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS22560_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS22685": {
+      "Name": "IZ85_RS22685",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS22685_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS22685_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS22685_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS22690": {
+      "Name": "IZ85_RS22690",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS22690_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS22690_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS22690_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    },
+    "IZ85_RS23325": {
+      "Name": "IZ85_RS23325",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS23325_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS23325_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/output_IZ85_RS23325_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    }
+  },
+  "FORMAT": "all",
+  "ORG": "other",
+  "MODE": "slow-sequential",
+  "REGION_GFF_FILE": "/services/SignalP-6.0/tmp/6A9528C000299B7B07036D10/region_output.gff3"
+}
