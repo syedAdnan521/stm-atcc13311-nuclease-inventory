@@ -1,0 +1,11 @@
+{
+    "exit_code": 0,
+    "arguments": [
+        "--fasta",
+        "stage3_clean.fasta"
+    ],
+    "app_uri": "DTU/DeepTMHMM:1.0.57",
+    "ended_at": "2026-08-31T08:09:21.757282Z",
+    "job_uuid": "cb66322d-55a3-403a-b08a-4d58d62f8d1b",
+    "started_at": "2026-08-31T08:08:05.772039Z"
+}

@@ -1,0 +1,136 @@
+##gff-version 3
+# IZ85_RS00810 Length: 280
+# IZ85_RS00810 Number of predicted TMRs: 0
+IZ85_RS00810	inside	1	280				
+//
+# IZ85_RS00950 Length: 234
+# IZ85_RS00950 Number of predicted TMRs: 0
+IZ85_RS00950	inside	1	234				
+//
+# IZ85_RS01305 Length: 266
+# IZ85_RS01305 Number of predicted TMRs: 0
+IZ85_RS01305	inside	1	266				
+//
+# IZ85_RS01685 Length: 990
+# IZ85_RS01685 Number of predicted TMRs: 0
+IZ85_RS01685	inside	1	990				
+//
+# IZ85_RS01955 Length: 115
+# IZ85_RS01955 Number of predicted TMRs: 0
+IZ85_RS01955	inside	1	115				
+//
+# IZ85_RS02290 Length: 311
+# IZ85_RS02290 Number of predicted TMRs: 0
+IZ85_RS02290	inside	1	311				
+//
+# IZ85_RS02965 Length: 268
+# IZ85_RS02965 Number of predicted TMRs: 0
+IZ85_RS02965	signal	1	23				
+IZ85_RS02965	outside	24	268				
+//
+# IZ85_RS03970 Length: 252
+# IZ85_RS03970 Number of predicted TMRs: 0
+IZ85_RS03970	inside	1	252				
+//
+# IZ85_RS04415 Length: 552
+# IZ85_RS04415 Number of predicted TMRs: 0
+IZ85_RS04415	inside	1	552				
+//
+# IZ85_RS05695 Length: 1067
+# IZ85_RS05695 Number of predicted TMRs: 0
+IZ85_RS05695	inside	1	1067				
+//
+# IZ85_RS06300 Length: 649
+# IZ85_RS06300 Number of predicted TMRs: 0
+IZ85_RS06300	inside	1	649				
+//
+# IZ85_RS06460 Length: 284
+# IZ85_RS06460 Number of predicted TMRs: 0
+IZ85_RS06460	signal	1	18				
+IZ85_RS06460	outside	19	284				
+//
+# IZ85_RS08125 Length: 187
+# IZ85_RS08125 Number of predicted TMRs: 0
+IZ85_RS08125	inside	1	187				
+//
+# IZ85_RS08420 Length: 865
+# IZ85_RS08420 Number of predicted TMRs: 0
+IZ85_RS08420	inside	1	865				
+//
+# IZ85_RS09975 Length: 114
+# IZ85_RS09975 Number of predicted TMRs: 0
+IZ85_RS09975	inside	1	114				
+//
+# IZ85_RS11525 Length: 878
+# IZ85_RS11525 Number of predicted TMRs: 0
+IZ85_RS11525	inside	1	878				
+//
+# IZ85_RS12105 Length: 183
+# IZ85_RS12105 Number of predicted TMRs: 0
+IZ85_RS12105	inside	1	183				
+//
+# IZ85_RS14940 Length: 1181
+# IZ85_RS14940 Number of predicted TMRs: 0
+IZ85_RS14940	inside	1	1181				
+//
+# IZ85_RS15455 Length: 235
+# IZ85_RS15455 Number of predicted TMRs: 0
+IZ85_RS15455	signal	1	22				
+IZ85_RS15455	outside	23	235				
+//
+# IZ85_RS15870 Length: 752
+# IZ85_RS15870 Number of predicted TMRs: 0
+IZ85_RS15870	inside	1	752				
+//
+# IZ85_RS15905 Length: 630
+# IZ85_RS15905 Number of predicted TMRs: 0
+IZ85_RS15905	inside	1	630				
+//
+# IZ85_RS16350 Length: 105
+# IZ85_RS16350 Number of predicted TMRs: 0
+IZ85_RS16350	inside	1	105				
+//
+# IZ85_RS16665 Length: 367
+# IZ85_RS16665 Number of predicted TMRs: 0
+IZ85_RS16665	inside	1	367				
+//
+# IZ85_RS17025 Length: 180
+# IZ85_RS17025 Number of predicted TMRs: 0
+IZ85_RS17025	inside	1	180				
+//
+# IZ85_RS17550 Length: 304
+# IZ85_RS17550 Number of predicted TMRs: 0
+IZ85_RS17550	inside	1	304				
+//
+# IZ85_RS18845 Length: 313
+# IZ85_RS18845 Number of predicted TMRs: 0
+IZ85_RS18845	inside	1	313				
+//
+# IZ85_RS19200 Length: 804
+# IZ85_RS19200 Number of predicted TMRs: 0
+IZ85_RS19200	inside	1	804				
+//
+# IZ85_RS22060 Length: 647
+# IZ85_RS22060 Number of predicted TMRs: 0
+IZ85_RS22060	signal	1	19				
+IZ85_RS22060	outside	20	647				
+//
+# IZ85_RS22490 Length: 329
+# IZ85_RS22490 Number of predicted TMRs: 0
+IZ85_RS22490	inside	1	329				
+//
+# IZ85_RS22560 Length: 331
+# IZ85_RS22560 Number of predicted TMRs: 0
+IZ85_RS22560	inside	1	331				
+//
+# IZ85_RS22685 Length: 1169
+# IZ85_RS22685 Number of predicted TMRs: 0
+IZ85_RS22685	inside	1	1169				
+//
+# IZ85_RS22690 Length: 304
+# IZ85_RS22690 Number of predicted TMRs: 0
+IZ85_RS22690	inside	1	304				
+//
+# IZ85_RS23325 Length: 717
+# IZ85_RS23325 Number of predicted TMRs: 0
+IZ85_RS23325	inside	1	717				
